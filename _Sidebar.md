@@ -1,12 +1,14 @@
 <ul>
-   <li>Level 1</li>
-   <li>Level 1</li>
-   <li>Level 1</li>
-   <li>Level 1</li>
-      <ul>
-         <li>Level 2</li>
-         <li><a href="#">Test Page 1</a></li>
-         <li><a href="#">Test Page 1</a></li>
-         </li>
-      </ul>
+  <li>Development
+    <ul>
+      <li>...</li>
+    </ul>
+  </li>
+  <li>Books
+    <ul>
+      <li><a href="https://dev.to/evertones/book-clean-code-1j50">Clean Code</a></li>
+      <li><a href="https://dev.to/evertones/pragmatic-thinking-and-learning-45bf">Pragmatic Thinking and Learning</a></li>
+      <li><a href="#">Pragmatic Programmer</a></li>
+    </ul>
+  </li>
 </ul>

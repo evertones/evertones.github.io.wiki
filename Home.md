@@ -6,7 +6,7 @@ It will be built to store my Knowledge Base for personal use.
 The personal website that is in the code must be re-written.
 
 Initial proposal:
-![](img/personal-website-proposal.png)
+![](https://github.com/evertones/evertones.github.io/blob/master/img/personal-website-proposal.png)
 
 
 Some references:

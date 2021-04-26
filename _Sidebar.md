@@ -19,6 +19,7 @@
   <li>
     <ul>
       <li><a href="https://phoenixnap.com/kb/how-to-create-sudo-user-on-ubuntu">Creating sudoers</a></li>
+      <li><a href="https://www.html5rocks.com/pt/tutorials/internals/howbrowserswork/">Como navegadores funcionam</a></li>
     </ul>
   </li>
 </ul>

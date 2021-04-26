@@ -11,3 +11,4 @@ Initial proposal:
 
 Some references:
 - https://careerbuzz.prosky.co/articles/tuesday-tip-what-to-include-on-your-personal-website
+- https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886

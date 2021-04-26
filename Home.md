@@ -2,6 +2,11 @@
 
 This space will be used as a personal Wiki Page.
 It will be built to store my Knowledge Base for personal use.
+
 The personal website that is in the code must be re-written.
+Initial proposal:
+![](img/personal-website-proposal.png)
+
+
 Some references:
 - https://careerbuzz.prosky.co/articles/tuesday-tip-what-to-include-on-your-personal-website

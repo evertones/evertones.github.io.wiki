@@ -1,7 +1,7 @@
-Welcome to the **website** wiki!
+# Wiki
 
-This is a website built with basic web technologies like HTML, Bootstrap, CSS, Javascript and PHP.
-The objective is to have a responsive webpage to present personal information in an organized and "easy to use" way, going beyond information stored on Linkedin (for example).
-
-The **website** is my initial project on Github, wich I used to test it.
-It is published under [evertones.org](evertones.org).
+This space will be used as a personal Wiki Page.
+It will be built to store my Knowledge Base for personal use.
+The personal website that is in the code must be re-written.
+Some references:
+- https://careerbuzz.prosky.co/articles/tuesday-tip-what-to-include-on-your-personal-website

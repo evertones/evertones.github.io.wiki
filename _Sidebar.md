@@ -16,4 +16,9 @@
       <li><a href="https://semver.org/">Semver</a></li>
     </ul>
   </li>
+  <li>
+    <ul>
+      <li><a href="https://phoenixnap.com/kb/how-to-create-sudo-user-on-ubuntu">Creating sudoers</a></li>
+    </ul>
+  </li>
 </ul>
